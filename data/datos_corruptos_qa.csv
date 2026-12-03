@@ -1,0 +1,4 @@
+Fecha,Precio_Activo,Indice_Mercado
+2026-06-01,100.0,5000.0
+2026-06-02,-15.0,5010.0
+2026-06-03,error_texto,5020.0
